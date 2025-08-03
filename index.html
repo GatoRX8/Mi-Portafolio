@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Gael R. | Desarrollador Web</title>
+    <style>
+        /* Estilos con temática irlandesa */
+        :root {
+            --irish-green: #228B22;
+            --dark-green: #006400;
+            --light-green: #90EE90;
+            --gold: #FFD700;
+            --white: #FFFFFF;
+            --gray: #F5F5F5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, var(--gray) 0%, var(--light-green) 100%);
+        }
+
+        /* Header con temática irlandesa */
+        header {
+            background: linear-gradient(135deg, var(--irish-green) 0%, var(--dark-green) 100%);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: "☘";
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 2rem;
+            color: var(--gold);
+        }
+
+        header::after {
+            content: "☘";
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            font-size: 2rem;
+            color: var(--gold);
+        }
+
+        .header-content h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header-content p {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--gold);
+        }
+
+        /* Navegación */
+        nav {
+            background: var(--dark-green);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background: var(--irish-green);
+            transform: translateY(-2px);
+        }
+
+        /* Contenedor principal */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Secciones */
+        section {
+            margin: 3rem 0;
+            padding: 2rem;
+            background: var(--white);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid var(--irish-green);
+        }
+
+        section h2 {
+            color: var(--dark-green);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-align: center;
+            position: relative;
+        }
+
+        section h2::after {
+            content: "☘";
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--gold);
+            font-size: 1.5rem;
+        }
+
+        /* Proyectos */
+        .proyectos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .proyecto-card {
+            background: var(--gray);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 2px solid var(--light-green);
+            transition: transform 0.3s ease;
+        }
+
+        .proyecto-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        .proyecto-card h3 {
+            color: var(--dark-green);
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-green);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin-bottom: 1rem;
+        }
+
+        .footer-symbols {
+            font-size: 1.5rem;
+            color: var(--gold);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+
+            .header-content h1 {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Encabezado principal -->
+    <header>
+        <div class="header-content">
+            <h1>Gael R.</h1>
+            <p>"Desarrollando sueños con la magia de Irlanda y las cartas de Ace"</p>
+        </div>
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#acerca-de">Acerca de mí</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenedor principal -->
+    <div class="container">
+        <!-- Sección de Inicio -->
+        <section id="inicio">
+            <h2>Bienvenido a mi Portafolio</h2>
+            <article>
+                <p>¡Bienvenidos a mi rincón digital! Soy Gael R., un apasionado y fachero estudiante de ING. en Desarrollo de Software que encuentra inspiración en la rica cultura irlandesa. Como los antiguos bardos que contaban historias alrededor del fuego, yo creo experiencias digitales que conectan con el corazón de los usuarios.</p>
+                <p>Mi enfoque combina la tradición del desarrollo web con la innovación moderna, creando soluciones que son tanto funcionales como hermosas. Cada proyecto es una nueva aventura, una oportunidad para explorar nuevas tecnologías y superar desafíos creativos.</p>
+            </article>
+        </section>
+
+        <!-- Sección Acerca de mí -->
+        <section id="acerca-de">
+            <h2>Acerca de mí</h2>
+            <article>
+                <p>Soy un desarrollador web apasionado por crear experiencias digitales excepcionales. Mi viaje en el mundo del desarrollo comenzó con la curiosidad de entender cómo funcionan las cosas en la web, y desde entonces he estado en constante aprendizaje y evolución.</p>
+                
+                <p>Mi filosofía de trabajo se inspira en la resiliencia irlandesa: adaptabilidad, creatividad y determinación. Creo que cada proyecto es una oportunidad para aprender algo nuevo y mejorar mis habilidades. Me especializo en:</p>
+                
+                <ul style="margin: 1rem 0; padding-left: 2rem;">
+                    <li>Desarrollo Frontend con HTML5, CSS3 y JavaScript</li>
+                    <li>Frameworks modernos como React y Vue.js</li>
+                    <li>Diseño responsivo y accesibilidad web</li>
+                    <li>Optimización de rendimiento y SEO</li>
+                    <li>Integración con APIs y servicios web</li>
+                </ul>
+
+                <p>Mi objetivo profesional es crear aplicaciones web que no solo cumplan con los requisitos técnicos, sino que también proporcionen una experiencia de usuario memorable y significativa. Busco constantemente nuevas tecnologías y metodologías para mantenerme actualizado en este campo en constante evolución.</p>
+            </article>
+        </section>
+
+        <!-- Sección de Proyectos -->
+        <section id="proyectos">
+            <h2>Mis Proyectos</h2>
+            <div class="proyectos-grid">
+                <div class="proyecto-card">
+                    <h3>Página Personal Irlandesa</h3>
+                    <p>Mi primera página web personal con temática irlandesa. Incluye información sobre mis gustos por el té irlandés, tréboles verdes y música ochentera, así como mis hábitos diarios.</p>
+                    <p><strong>Tecnologías:</strong> HTML5, CSS básico</p>
+                </div>
+
+                <div class="proyecto-card">
+                    <h3>Sistema de Manejo de Datos</h3>
+                    <p>Aplicación web para gestionar listas de elementos con funcionalidades de agregar, eliminar y ordenar. Inspirado en Ace Visconti y la cultura chopper irlandesa.</p>
+                    <p><strong>Tecnologías:</strong> HTML5, CSS3, JavaScript</p>
+                </div>
+
+                <div class="proyecto-card">
+                    <h3>Lista de Tareas con POO</h3>
+                    <p>Aplicación de gestión de tareas implementada con Programación Orientada a Objetos en JavaScript. Permite agregar, completar y gestionar tareas de manera eficiente.</p>
+                    <p><strong>Tecnologías:</strong> HTML5, CSS3, JavaScript (POO)</p>
+                </div>
+
+                <div class="proyecto-card">
+                    <h3>Irish Chopper Shop</h3>
+                    <p>Tienda virtual con temática irlandesa y chopper, inspirada en Ace Visconti. Sistema de gestión de productos con cálculo de impuestos y demostración de funcionalidades avanzadas.</p>
+                    <p><strong>Tecnologías:</strong> HTML5, CSS3, JavaScript, JSON</p>
+                </div>
+
+                <div class="proyecto-card">
+                    <h3>Gestión de Inventario</h3>
+                    <p>Sistema de gestión de productos para tienda de motos chopper con temática irlandesa. Incluye manejo de datos JSON, cálculo de totales y gestión de inventario.</p>
+                    <p><strong>Tecnologías:</strong> JavaScript, JSON, LocalStorage</p>
+                </div>
+
+                <div class="proyecto-card">
+                    <h3>Portafolio Personal Irlandés</h3>
+                    <p>Portafolio web personal con diseño responsivo y temática irlandesa. Incluye navegación semántica, secciones organizadas y elementos decorativos celtas.</p>
+                    <p><strong>Tecnologías:</strong> HTML5, CSS3, Diseño Responsivo</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Contacto -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <article>
+                <p>¿Te gustaría colaborar en un proyecto o simplemente charlar sobre desarrollo web? ¡Me encantaría escuchar de ti!</p>
+                <p>Puedes contactarme a través de:</p>
+                <ul style="margin: 1rem 0; padding-left: 2rem;">
+                    <li><strong>Email:</strong> gael.escobedohuerta@cesunbc.edu.mx</li>
+                    <li><strong>GitHub:</strong> github.com/GatoRX8</li>
+                </ul>
+                <p>Estoy siempre abierto a nuevas oportunidades y colaboraciones interesantes. ¡No dudes en contactarme!</p>
+            </article>
+        </section>
+    </div>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-symbols">☘ ☘ ☘</div>
+        <p>&copy; 2024 Gael R. - Desarrollador Web</p>
+        <p>"Que la suerte del irlandés te acompañe en todos tus proyectos"</p>
+        <div class="footer-symbols">☘ ☘ ☘</div>
+    </footer>
+</body>
+</html> 
